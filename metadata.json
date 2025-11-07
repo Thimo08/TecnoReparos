@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TecnoReparos - Gerenciador de O.S.",
+  "description": "Um sistema web para técnicos gerenciarem Ordens de Serviço (O.S.) de forma eficiente. Permite cadastrar, visualizar, editar, excluir e atualizar o status de reparos, com um design limpo e temas claro e escuro.",
+  "requestFramePermissions": []
+}
